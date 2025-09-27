@@ -1,0 +1,17 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Simplified version for favicon -->
+  <path d="M16 2L27.713 9V23L16 30L4.287 23V9L16 2Z" fill="url(#gradient1)" stroke="#4da6ff" stroke-width="1"/>
+  <path d="M16 5L24 10V20C24 20 21 26 16 26C11 26 8 20 8 20V10L16 5Z" fill="url(#gradient2)"/>
+  <path d="M13 15L15 17L19 13" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  
+  <defs>
+    <linearGradient id="gradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4da6ff"/>
+      <stop offset="100%" style="stop-color:#764ba2"/>
+    </linearGradient>
+    <linearGradient id="gradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#10b981"/>
+      <stop offset="100%" style="stop-color:#059669"/>
+    </linearGradient>
+  </defs>
+</svg>

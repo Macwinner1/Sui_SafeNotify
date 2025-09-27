@@ -1,0 +1,9 @@
+---
+keystore:
+  File: "./sui.keystore"
+envs:
+  - alias: testnet
+    rpc: "https://fullnode.testnet.sui.io:443"
+    ws: ~
+active_env: testnet
+active_address: "0x650ad798c62a4f71ad1ebbbd4a145c12d37ed4f4d119fc230c2bbce1e4fd3ae1"

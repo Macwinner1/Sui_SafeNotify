@@ -1,0 +1,16 @@
+{
+  "packageId": "0x0000000000000000000000000000000000000000000000000000000000000000",
+  "network": "testnet",
+  "moduleNames": {
+    "safeNotify": "safe_notify"
+  },
+  "networkConfig": {
+    "testnet": {
+      "rpcUrl": "https://fullnode.testnet.sui.io:443",
+      "faucetUrl": "https://faucet.sui.io"
+    }
+  },
+  "contractObjects": {
+    "registry": "0x0000000000000000000000000000000000000000000000000000000000000000"
+  }
+}
